@@ -1,0 +1,21 @@
+{
+  "name": "tallgrass-voice",
+  "version": "1.0.0",
+  "description": "Voice concierge widget and backend for Tallgrass Books.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "migrate": "node src/migrate.js",
+    "test": "node --test tests"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,17 @@
+/* Styles for Tallgrass Voice widget.
+   Normally injected by widget.js, but exported here so shop owners who
+   want to pre-cache the styles can <link> this file directly. */
+
+.tg-voice-launch {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    background: #2d4a32;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 20px;
+    font: 600 15px/1 -apple-system, system-ui, sans-serif;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+}
